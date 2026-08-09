@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PERKALIKU - Petualangan Perkalian Seru</title>
+
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HALAMAN UTAMA PERKALIKU
+    ========================== -->
+
+    <div class="app">
+
+    <!-- ==============================
+         SCREEN 1 : HALAMAN PEMBUKA
+    =============================== -->
+    <section id="screenHome" class="screen screen-home">
+
+        <button class="home-click-area" onclick="mulaiPetualangan()">
+        🚀 Mulai Petualangan
+    </button>
+
+    </section>
+
+
+    <!-- ==============================
+         SCREEN 2 : MENU UTAMA
+    =============================== -->
+    <section
+        id="screenMenu"
+        class="screen screen-menu">
+
+        <div class="menu-header">
+
+            <button
+                class="btn-kembali"
+                onclick="kembaliKeHome()">
+                ◀ Kembali
+            </button>
+
+            <div>
+                <p>SELAMAT DATANG, PETUALANG! 👋</p>
+
+                <h2>
+                    🎮 Pilih Petualanganmu
+                </h2>
+            </div>
+
+        </div>
+
+
+        <div class="menu-grid">
+
+            <!-- MATERI -->
+            <div class="menu-card materi">
+
+                <div class="card-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Materi Perkalian
+                </h3>
+
+                <p>
+                    Pelajari konsep perkalian
+                    dengan mudah dan menyenangkan.
+                </p>
+
+                <button onclick="bukaMenu('Materi Perkalian')">
+                    Mulai Belajar
+                </button>
+
+            </div>
+
+
+            <!-- FLASHCARD -->
+            <div class="menu-card flashcard">
+
+                <div class="card-icon">
+                    🃏
+                </div>
+
+                <h3>
+                    Flashcard
+                </h3>
+
+                <p>
+                    Latih ingatanmu dengan
+                    kartu perkalian interaktif.
+                </p>
+
+                <button onclick="bukaMenu('Flashcard')">
+                    Buka Flashcard
+                </button>
+
+            </div>
+
+
+            <!-- LKPD -->
+            <div class="menu-card lkpd">
+
+                <div class="card-icon">
+                    📝
+                </div>
+
+                <h3>
+                    LKPD Interaktif
+                </h3>
+
+                <p>
+                    Kerjakan latihan perkalian
+                    secara interaktif.
+                </p>
+
+                <button onclick="bukaMenu('LKPD Interaktif')">
+                    Kerjakan LKPD
+                </button>
+
+            </div>
+
+
+            <!-- GAME -->
+            <div class="menu-card game">
+
+                <div class="card-icon">
+                    🎲
+                </div>
+
+                <h3>
+                    Game Perkalian
+                </h3>
+
+                <p>
+                    Uji kemampuanmu melalui
+                    permainan perkalian.
+                </p>
+
+                <button onclick="bukaMenu('Game Perkalian')">
+                    Main Sekarang
+                </button>
+
+            </div>
+
+
+            <!-- KUIS -->
+            <div class="menu-card kuis">
+
+                <div class="card-icon">
+                    🏆
+                </div>
+
+                <h3>
+                    Kuis Tantangan
+                </h3>
+
+                <p>
+                    Jawab pertanyaan dan
+                    kumpulkan skor terbaikmu.
+                </p>
+
+                <button onclick="bukaMenu('Kuis Tantangan')">
+                    Mulai Kuis
+                </button>
+
+            </div>
+
+
+            <!-- TENTANG -->
+            <div class="menu-card tentang">
+
+                <div class="card-icon">
+                    💡
+                </div>
+
+                <h3>
+                    Tentang PERKALIKU
+                </h3>
+
+                <p>
+                    Kenali lebih jauh media
+                    pembelajaran PERKALIKU.
+                </p>
+
+                <button onclick="bukaMenu('Tentang PERKALIKU')">
+                    Lihat
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- ========================================
+     SCREEN 3 : MATERI PERKALIAN
+========================================= -->
+
+<section
+    id="screenMateri"
+    class="screen screen-materi">
+
+    <div class="materi-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKeMenu()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 PERKALIKU</p>
+
+            <h2>
+                Materi Perkalian
+            </h2>
+
+            <span>
+                Yuk belajar perkalian dengan cara
+                yang mudah dan menyenangkan! 🚀
+            </span>
+        </div>
+
+    </div>
+
+
+    <div class="materi-grid">
+
+        <!-- MATERI 1 -->
+        <div class="materi-card">
+
+            <div class="materi-icon">
+                🔢
+            </div>
+
+            <h3>
+                Apa Itu Perkalian?
+            </h3>
+
+            <p>
+                Kenali perkalian sebagai
+                penjumlahan berulang.
+            </p>
+
+            <button onclick="bukaMateri('pengertian')">
+                Pelajari
+            </button>
+
+        </div>
+
+
+        <!-- MATERI 2 -->
+        <div class="materi-card">
+
+            <div class="materi-icon">
+                ✋
+            </div>
+
+            <h3>
+                Perkalian Dasar
+            </h3>
+
+            <p>
+                Belajar perkalian dasar
+                dari 1 sampai 10.
+            </p>
+
+            <button onclick="bukaMateri('dasar')">
+                Pelajari
+            </button>
+
+        </div>
+
+
+        <!-- MATERI 3 -->
+        <div class="materi-card">
+
+            <div class="materi-icon">
+                🧩
+            </div>
+
+            <h3>
+                Cara Mudah Menghitung
+            </h3>
+
+            <p>
+                Gunakan kelompok benda dan
+                pola untuk membantu berhitung.
+            </p>
+
+            <button onclick="bukaMateri('cara')">
+                Pelajari
+            </button>
+
+        </div>
+
+
+        <!-- MATERI 4 -->
+        <div class="materi-card">
+
+            <div class="materi-icon">
+                🚀
+            </div>
+
+            <h3>
+                Trik Perkalian
+            </h3>
+
+            <p>
+                Temukan beberapa cara mudah
+                untuk mengingat perkalian.
+            </p>
+
+            <button onclick="bukaMateri('trik')">
+                Pelajari
+            </button>
+
+        </div>
+
+
+        <!-- MATERI 5 -->
+        <div class="materi-card">
+
+            <div class="materi-icon">
+                🎯
+            </div>
+
+            <h3>
+                Contoh Soal
+            </h3>
+
+            <p>
+                Lihat contoh soal perkalian
+                dari yang mudah hingga menantang.
+            </p>
+
+            <button onclick="bukaMateri('contoh')">
+                Pelajari
+            </button>
+
+        </div>
+
+
+        <!-- MATERI 6 -->
+        <div class="materi-card">
+
+            <div class="materi-icon">
+                ⭐
+            </div>
+
+            <h3>
+                Latihan Cepat
+            </h3>
+
+            <p>
+                Uji pemahamanmu setelah
+                mempelajari materi.
+            </p>
+
+            <button onclick="bukaMateri('latihan')">
+                Mulai Latihan
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================
+     SCREEN 4 : PENGERTIAN PERKALIAN
+========================================= -->
+
+<section
+    id="screenPengertian"
+    class="screen screen-pengertian">
+
+    <div class="pengertian-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKeMateri()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 MATERI 1</p>
+
+            <h2>
+                Apa Itu Perkalian?
+            </h2>
+
+            <span>
+                Yuk kenalan dengan perkalian! 🔢
+            </span>
+        </div>
+
+    </div>
+
+
+    <div class="pengertian-content">
+
+        <div class="materi-intro">
+
+            <div class="big-icon">
+                🧮
+            </div>
+
+            <h3>
+                Perkalian adalah penjumlahan berulang
+            </h3>
+
+            <p>
+                Perkalian digunakan untuk menghitung
+                beberapa kelompok benda yang memiliki
+                jumlah sama.
+            </p>
+
+        </div>
+
+
+        <!-- CONTOH VISUAL -->
+
+        <div class="contoh-perkalian">
+
+            <h3>
+                Contoh sederhana
+            </h3>
+
+            <p>
+                Ada <strong>3 kelompok</strong>.
+                Setiap kelompok memiliki
+                <strong>2 apel</strong>.
+            </p>
+
+
+            <div class="kelompok-benda">
+
+                <div class="kelompok">
+                    🍎 🍎
+                </div>
+
+                <div class="kelompok">
+                    🍎 🍎
+                </div>
+
+                <div class="kelompok">
+                    🍎 🍎
+                </div>
+
+            </div>
+
+
+            <div class="persamaan">
+
+                <div>
+                    2 + 2 + 2 = <strong>6</strong>
+                </div>
+
+                <div class="arrow">
+                    ⬇️
+                </div>
+
+                <div class="hasil-perkalian">
+                    3 × 2 = <strong>6</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- KESIMPULAN -->
+
+        <div class="kesimpulan-materi">
+
+            <div class="kesimpulan-icon">
+                ⭐
+            </div>
+
+            <div>
+
+                <h3>
+                    Ingat!
+                </h3>
+
+                <p>
+                    Perkalian adalah cara cepat
+                    untuk menjumlahkan bilangan
+                    yang sama secara berulang.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="btn-lanjut"
+            onclick="kembaliKeMateri()">
+
+            📚 Kembali ke Pilihan Materi
+
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2026 PERKALIKU
+        </p>
+
+        <p>
+            Petualangan Perkalian Seru untuk
+            Siswa Kelas III SD
+        </p>
+
+    </footer>
+
+</div>
+
+
+        <!-- FOOTER -->
+        <footer class="footer">
+
+            <p>
+                © 2026 PERKALIKU
+            </p>
+
+            <p>
+                Petualangan Perkalian Seru untuk Siswa Kelas III SD
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="../JS/script.js"></script>
+
+</body>
+</html>

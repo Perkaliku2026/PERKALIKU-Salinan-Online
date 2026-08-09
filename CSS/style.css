@@ -1,0 +1,1084 @@
+/* ========================================
+   PERKALIKU
+   Petualangan Perkalian Seru
+   ======================================== */
+
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* BODY */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f7ff;
+    color: #333;
+}
+
+
+/* APP */
+.app {
+    min-height: 100vh;
+}
+
+
+/* ========================================
+   SCREEN
+   ======================================== */
+
+.screen {
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* ========================================
+   SCREEN HOME
+   ======================================== */
+
+.screen-home {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background-image: url("../Gambar/Background HomeScreen.png");
+    background-size: cover;
+    background-position: center 35%;
+    background-repeat: no-repeat;
+}
+.home-click-area {
+    position: absolute;
+
+    left: 50%;
+    top: 90%;
+
+    transform: translate(-50%, -50%);
+
+    width: 30%;
+    height: 12%;
+
+    background: transparent;
+    border: none;
+
+    cursor: pointer;
+
+    color: transparent;
+}
+
+.home-content {
+    max-width: 700px;
+}
+
+
+/* ICON */
+
+.home-logo {
+    font-size: 100px;
+    margin-bottom: 10px;
+}
+
+
+/* TEXT */
+
+.welcome {
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+
+.home-content h1 {
+    font-size: 72px;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+
+.home-content h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+
+.home-description {
+    font-size: 18px;
+    line-height: 1.7;
+
+    max-width: 600px;
+
+    margin: 0 auto 30px;
+}
+
+
+/* ========================================
+   TOMBOL MULAI
+   ======================================== */
+
+.btn-mulai {
+    border: none;
+
+    background: #ffb000;
+    color: white;
+
+    padding: 16px 35px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    border-radius: 35px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.btn-mulai:hover {
+    transform: translateY(-4px);
+
+    background: #ff9800;
+
+    box-shadow:
+        0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+
+/* ========================================
+   SCREEN MENU
+   ======================================== */
+
+.screen-menu {
+    min-height: 100vh;
+
+    padding: 45px 7%;
+
+    /* BACKGROUND GAMBAR MENU */
+    background-image:
+        linear-gradient(
+            rgba(244, 247, 255, 0.059),
+            rgba(244, 247, 255, 0.059)
+        ),
+        url("../Gambar/Background Menu.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* MENU HEADER */
+
+.menu-header {
+    max-width: 1200px;
+
+    margin: 0 auto 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+
+.menu-header p {
+    color: #777;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+
+.menu-header h2 {
+    color: #263b80;
+
+    font-size: 34px;
+}
+
+
+/* KEMBALI */
+
+.btn-kembali {
+    border: none;
+
+    background: white;
+
+    color: #3159d9;
+
+    padding: 11px 18px;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+
+.btn-kembali:hover {
+    transform: translateX(-3px);
+
+    background: #3159d9;
+
+    color: white;
+}
+
+
+/* ========================================
+   MENU GRID
+   ======================================== */
+
+.menu-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* ========================================
+   MENU CARD
+   ======================================== */
+
+.menu-card {
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+
+    border-top: 6px solid #3159d9;
+}
+
+
+.menu-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 30px
+        rgba(0, 0, 0, 0.14);
+}
+
+
+.card-icon {
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+
+.menu-card h3 {
+    font-size: 21px;
+
+    color: #263b80;
+
+    margin-bottom: 12px;
+}
+
+
+.menu-card p {
+    color: #666;
+
+    line-height: 1.5;
+
+    min-height: 70px;
+
+    margin-bottom: 18px;
+}
+
+
+/* WARNA KARTU */
+
+.materi {
+    border-top-color: #4285f4;
+}
+
+
+.flashcard {
+    border-top-color: #9b59b6;
+}
+
+
+.lkpd {
+    border-top-color: #27ae60;
+}
+
+
+.game {
+    border-top-color: #f39c12;
+}
+
+
+.kuis {
+    border-top-color: #e74c3c;
+}
+
+
+.tentang {
+    border-top-color: #16a085;
+}
+
+
+/* ========================================
+   BUTTON CARD
+   ======================================== */
+
+.menu-card button {
+    border: none;
+
+    background: #3159d9;
+
+    color: white;
+
+    padding: 11px 20px;
+
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.menu-card button:hover {
+    transform: scale(1.05);
+
+    opacity: 0.9;
+}
+
+
+/* ========================================
+   FOOTER
+   ======================================== */
+
+.footer {
+    background: #263b80;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    line-height: 1.8;
+
+    font-size: 14px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 850px) {
+
+    .home-content h1 {
+        font-size: 50px;
+    }
+
+    .home-content h2 {
+        font-size: 24px;
+    }
+
+    .home-logo {
+        font-size: 75px;
+    }
+
+
+    .menu-header {
+        align-items: flex-start;
+    }
+
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+}/* ========================================
+   ANIMASI PERPINDAHAN SCREEN
+   ======================================== */
+
+.screen {
+    animation-fill-mode: both;
+}
+
+
+/* Animasi masuk */
+.screen-masuk {
+    animation-name: screenMasuk;
+    animation-duration: 1.0s;
+}
+
+
+/* Animasi keluar */
+.screen-keluar {
+    animation-name: screenKeluar;
+    animation-duration: 1.0s;
+}
+
+
+@keyframes screenMasuk {
+
+    from {
+        opacity: 0;
+        transform: scale(1.04);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+@keyframes screenKeluar {
+
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+
+}/* ========================================
+   SCREEN MATERI PERKALIAN
+======================================== */
+
+.screen-materi {
+    min-height: 100vh;
+
+    padding: 45px 7%;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.12),
+            rgba(255, 255, 255, 0.12)
+        ),
+        url("../Gambar/Background Menu.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* ========================================
+   HEADER MATERI
+======================================== */
+
+.materi-header {
+    max-width: 1200px;
+
+    margin: 0 auto 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.materi-header p {
+    color: #777;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.materi-header h2 {
+    color: #263b80;
+
+    font-size: 34px;
+
+    margin-bottom: 5px;
+}
+
+.materi-header span {
+    color: #555;
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   GRID MATERI
+======================================== */
+
+.materi-grid {
+    max-width: 1200px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* ========================================
+   CARD MATERI
+======================================== */
+
+.materi-card {
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 28px;
+
+    border-radius: 22px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.12);
+
+    transition: 0.3s;
+
+    border-top: 6px solid #3159d9;
+}
+
+.materi-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 30px
+        rgba(0, 0, 0, 0.18);
+}
+
+
+/* ========================================
+   ICON MATERI
+======================================== */
+
+.materi-icon {
+    font-size: 55px;
+
+    margin-bottom: 15px;
+}
+
+
+/* ========================================
+   JUDUL CARD
+======================================== */
+
+.materi-card h3 {
+    font-size: 21px;
+
+    color: #263b80;
+
+    margin-bottom: 12px;
+}
+
+
+/* ========================================
+   DESKRIPSI CARD
+======================================== */
+
+.materi-card p {
+    color: #666;
+
+    line-height: 1.5;
+
+    min-height: 65px;
+
+    margin-bottom: 18px;
+}
+
+
+/* ========================================
+   BUTTON MATERI
+======================================== */
+
+.materi-card button {
+    border: none;
+
+    background: #3159d9;
+
+    color: white;
+
+    padding: 11px 22px;
+
+    border-radius: 22px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.materi-card button:hover {
+    background: #2448bd;
+
+    transform: scale(1.05);
+}
+
+
+/* ========================================
+   WARNA SETIAP MATERI
+======================================== */
+
+.materi-card:nth-child(1) {
+    border-top-color: #4285f4;
+}
+
+.materi-card:nth-child(2) {
+    border-top-color: #9b59b6;
+}
+
+.materi-card:nth-child(3) {
+    border-top-color: #27ae60;
+}
+
+.materi-card:nth-child(4) {
+    border-top-color: #f39c12;
+}
+
+.materi-card:nth-child(5) {
+    border-top-color: #e74c3c;
+}
+
+.materi-card:nth-child(6) {
+    border-top-color: #16a085;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .materi-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .screen-materi {
+        padding: 30px 20px;
+    }
+
+    .materi-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .materi-header h2 {
+        font-size: 28px;
+    }
+
+    .materi-grid {
+        grid-template-columns: 1fr;
+    }
+
+}/* ========================================
+   SCREEN 4 : PENGERTIAN PERKALIAN
+======================================== */
+
+.screen-pengertian {
+    min-height: 100vh;
+
+    padding: 45px 7%;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.15),
+            rgba(255, 255, 255, 0.15)
+        ),
+        url("../Gambar/Background Menu.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+
+/* ========================================
+   HEADER PENGERTIAN
+======================================== */
+
+.pengertian-header {
+    max-width: 1200px;
+
+    margin: 0 auto 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.pengertian-header p {
+    color: #777;
+
+    font-size: 14px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.pengertian-header h2 {
+    color: #263b80;
+
+    font-size: 34px;
+
+    margin-bottom: 5px;
+}
+
+.pengertian-header span {
+    color: #555;
+
+    font-size: 16px;
+}
+
+
+/* ========================================
+   CONTENT
+======================================== */
+
+.pengertian-content {
+    max-width: 1000px;
+
+    margin: auto;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 25px;
+}
+
+
+/* ========================================
+   INTRO
+======================================== */
+
+.materi-intro {
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.12);
+}
+
+.big-icon {
+    font-size: 65px;
+
+    margin-bottom: 10px;
+}
+
+.materi-intro h3 {
+    color: #263b80;
+
+    font-size: 25px;
+
+    margin-bottom: 12px;
+}
+
+.materi-intro p {
+    color: #666;
+
+    line-height: 1.6;
+
+    max-width: 700px;
+
+    margin: auto;
+}
+
+
+/* ========================================
+   CONTOH PERKALIAN
+======================================== */
+
+.contoh-perkalian {
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.12);
+}
+
+.contoh-perkalian h3 {
+    color: #263b80;
+
+    font-size: 24px;
+
+    margin-bottom: 10px;
+}
+
+.contoh-perkalian p {
+    color: #666;
+
+    line-height: 1.6;
+
+    margin-bottom: 25px;
+}
+
+
+/* ========================================
+   KELOMPOK BENDA
+======================================== */
+
+.kelompok-benda {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    margin: 20px 0 30px;
+}
+
+.kelompok {
+    background: #fff4d6;
+
+    padding: 18px 25px;
+
+    border-radius: 18px;
+
+    font-size: 35px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.kelompok:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+
+/* ========================================
+   PERSAMAAN
+======================================== */
+
+.persamaan {
+    font-size: 24px;
+
+    color: #263b80;
+
+    font-weight: bold;
+}
+
+.persamaan .arrow {
+    margin: 10px 0;
+
+    font-size: 22px;
+}
+
+.hasil-perkalian {
+    display: inline-block;
+
+    background: #e8f0ff;
+
+    color: #3159d9;
+
+    padding: 12px 25px;
+
+    border-radius: 18px;
+
+    font-size: 28px;
+
+    box-shadow:
+        0 5px 15px
+        rgba(49, 89, 217, 0.12);
+}
+
+
+/* ========================================
+   KESIMPULAN
+======================================== */
+
+.kesimpulan-materi {
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 22px 28px;
+
+    border-radius: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.10);
+}
+
+.kesimpulan-icon {
+    font-size: 45px;
+}
+
+.kesimpulan-materi h3 {
+    color: #263b80;
+
+    margin-bottom: 5px;
+}
+
+.kesimpulan-materi p {
+    color: #666;
+
+    line-height: 1.5;
+}
+
+
+/* ========================================
+   BUTTON LANJUT
+======================================== */
+
+.btn-lanjut {
+    align-self: center;
+
+    border: none;
+
+    background: #3159d9;
+
+    color: white;
+
+    padding: 13px 25px;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 6px 15px
+        rgba(49, 89, 217, 0.20);
+}
+
+.btn-lanjut:hover {
+    background: #2448bd;
+
+    transform: translateY(-3px);
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .screen-pengertian {
+        padding: 30px 20px;
+    }
+
+    .pengertian-header {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .pengertian-header h2 {
+        font-size: 28px;
+    }
+
+    .materi-intro h3 {
+        font-size: 21px;
+    }
+
+    .kelompok {
+        font-size: 28px;
+    }
+
+    .persamaan {
+        font-size: 21px;
+    }
+
+    .hasil-perkalian {
+        font-size: 24px;
+    }
+
+    .kesimpulan-materi {
+        align-items: flex-start;
+    }
+}
+/* ========================================
+   KONDISI AWAL SCREEN
+======================================== */
+
+#screenMenu,
+#screenMateri,
+#screenPengertian {
+    display: none;
+}

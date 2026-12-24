@@ -17,10 +17,32 @@
 
     <div class="app">
 
+        <!-- SISTEM AUDIO PERKALIKU -->
+
+<audio id="backgroundMusic" loop>
+    <source src="../AUDIO/background-music.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="soundClick" src="../AUDIO/button-click.mp3"></audio>
+<audio id="soundCorrect" src="../AUDIO/correct-answer.mp3"></audio>
+<audio id="soundWrong" src="../AUDIO/wrong-answer.mp3"></audio>
+<audio id="soundComplete" src="../AUDIO/level-complete.mp3"></audio>
+<audio id="soundReward" src="../AUDIO/reward.mp3"></audio>
+<audio id="soundHooray" src="../AUDIO/hooray.mp3"></audio>
+<audio id="soundTransition" src="../AUDIO/transition.mp3"></audio>
+<audio id="soundNotification" src="../AUDIO/notification.mp3"></audio>
+
     <!-- ==============================
          SCREEN 1 : HALAMAN PEMBUKA
     =============================== -->
     <section id="screenHome" class="screen screen-home">
+        <!-- TOMBOL MUSIK -->
+<button
+    id="btnMusic"
+    class="btn-music"
+    onclick="toggleMusic()">
+    🔇 Musik OFF
+</button>
 
         <button class="home-click-area" onclick="mulaiPetualangan()">
         🚀 Mulai Petualangan
@@ -373,19 +395,635 @@
 
 </section>
 
+
 <!-- ========================================
-     SCREEN 4 : PENGERTIAN PERKALIAN
+SCREEN BARU : PERKALIAN DASAR
 ========================================= -->
 
-<section
-    id="screenPengertian"
-    class="screen screen-pengertian">
+<div id="screenPerkalianDasar" class="screen" style="display: none;">
 
     <div class="pengertian-header">
 
         <button
             class="btn-kembali"
-            onclick="kembaliKeMateri()">
+            onclick="kembaliKeMenuDariDasar()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 MATERI 2</p>
+
+            <h2>Perkalian Dasar 🔢</h2>
+
+            <span>
+                Yuk belajar perkalian dari 1 sampai 10!
+            </span>
+        </div>
+
+    </div>
+
+    <div class="pengertian-content">
+
+        <div class="materi-intro">
+
+            <div class="big-icon">✖️</div>
+
+            <h3>Mengenal Perkalian Dasar</h3>
+
+            <p>
+                Perkalian dasar membantu kita menghitung
+                dengan lebih cepat.
+            </p>
+
+            <p>
+                Pilih salah satu angka di bawah ini
+                untuk melihat tabel perkaliannya.
+            </p>
+
+        </div>
+
+        <div class="contoh-perkalian">
+
+            <h3>🎯 Pilih Angka Perkalian</h3>
+
+            <div class="pilihan-jawaban">
+
+                <button onclick="pilihPerkalian(1)">1</button>
+                <button onclick="pilihPerkalian(2)">2</button>
+                <button onclick="pilihPerkalian(3)">3</button>
+                <button onclick="pilihPerkalian(4)">4</button>
+                <button onclick="pilihPerkalian(5)">5</button>
+                <button onclick="pilihPerkalian(6)">6</button>
+                <button onclick="pilihPerkalian(7)">7</button>
+                <button onclick="pilihPerkalian(8)">8</button>
+                <button onclick="pilihPerkalian(9)">9</button>
+                <button onclick="pilihPerkalian(10)">10</button>
+
+            </div>
+
+        </div>
+
+        <div class="materi-intro">
+
+            <h3 id="judulTabelPerkalian">
+                📖 Tabel Perkalian
+            </h3>
+
+            <div id="isiTabelPerkalian">
+                <p>
+                    Silakan pilih angka terlebih dahulu.
+                </p>
+            </div>
+
+        </div>
+
+        <button
+            class="btn-lanjut"
+            onclick="kembaliKeMenuDariDasar()">
+
+            Selesai Belajar ✓
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ========================================
+SCREEN BARU : CARA MUDAH MENGHITUNG
+========================================= -->
+
+<div id="screenCaraMenghitung" class="screen" style="display: none;">
+
+    <div class="pengertian-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKeMenuDariCara()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 MATERI 3</p>
+
+            <h2>Cara Mudah Menghitung 🧩</h2>
+
+            <span>
+                Belajar perkalian dengan cara yang menyenangkan!
+            </span>
+        </div>
+
+    </div>
+
+    <div class="pengertian-content">
+
+        <!-- CARA 1 -->
+
+        <div class="materi-intro">
+
+            <div class="big-icon">🍎</div>
+
+            <h3>1. Menggunakan Kelompok Benda</h3>
+
+            <p>
+                Perkalian bisa dihitung dengan mengelompokkan
+                benda yang jumlahnya sama.
+            </p>
+
+            <p>
+                Contoh: Ada 3 kelompok apel.
+                Setiap kelompok berisi 2 apel.
+            </p>
+
+            <div class="kelompok-benda">
+
+                <div class="kelompok">🍎 🍎</div>
+                <div class="kelompok">🍎 🍎</div>
+                <div class="kelompok">🍎 🍎</div>
+
+            </div>
+
+            <div class="hasil-perkalian">
+                2 + 2 + 2 = 6
+                <br>
+                3 × 2 = 6
+            </div>
+
+        </div>
+
+
+        <!-- CARA 2 -->
+
+        <div class="materi-intro">
+
+            <div class="big-icon">➕</div>
+
+            <h3>2. Menggunakan Penjumlahan Berulang</h3>
+
+            <p>
+                Perkalian juga bisa dilakukan dengan
+                menjumlahkan angka yang sama berulang kali.
+            </p>
+
+            <div class="hasil-perkalian">
+                4 × 3
+                <br><br>
+                = 3 + 3 + 3 + 3
+                <br><br>
+                = 12
+            </div>
+
+            <p>
+                Jadi, 4 kelompok yang masing-masing berisi
+                3 benda memiliki jumlah 12 benda.
+            </p>
+
+        </div>
+
+
+        <!-- CARA 3 -->
+
+        <div class="materi-intro">
+
+            <div class="big-icon">🔢</div>
+
+            <h3>3. Menggunakan Garis Bilangan</h3>
+
+            <p>
+                Kita bisa menghitung perkalian dengan
+                melompat pada garis bilangan.
+            </p>
+
+            <p>
+                Contoh: 3 × 2 berarti melompat 3 kali,
+                masing-masing sejauh 2 langkah.
+            </p>
+
+            <div class="garis-bilangan">
+
+                <div class="angka-bilangan">
+                    <span>0</span>
+                    <span>2</span>
+                    <span>4</span>
+                    <span>6</span>
+                </div>
+
+                <div class="garis-lompatan">
+                    ➜ 2 ➜ 2 ➜ 2
+                </div>
+
+            </div>
+
+            <div class="hasil-perkalian">
+                3 × 2 = 6
+            </div>
+
+        </div>
+
+
+        <!-- KESIMPULAN -->
+
+        <div class="kesimpulan-materi">
+
+            <div class="kesimpulan-icon">💡</div>
+
+            <div>
+
+                <h3>Ingat Ya!</h3>
+
+                <p>
+                    Perkalian dapat dihitung dengan
+                    kelompok benda, penjumlahan berulang,
+                    dan garis bilangan.
+                </p>
+
+                <p>
+                    Pilih cara yang paling mudah kamu pahami!
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <button
+            class="btn-lanjut"
+            onclick="kembaliKeMenuDariCara()">
+
+            Selesai Belajar ✓
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ========================================
+SCREEN BARU : TRIK PERKALIAN
+========================================= -->
+
+<div id="screenTrikPerkalian" class="screen" style="display: none;">
+
+    <div class="pengertian-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKeMenuDariTrik()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 MATERI 4</p>
+
+            <h2>Trik Perkalian 🚀</h2>
+
+            <span>
+                Temukan pola perkalian yang mudah diingat!
+            </span>
+        </div>
+
+    </div>
+
+    <div class="pengertian-content">
+
+        <div class="materi-intro">
+
+            <div class="big-icon">💡</div>
+
+            <h3>Belajar Trik Perkalian</h3>
+
+            <p>
+                Setiap perkalian memiliki pola yang menarik.
+                Yuk, pilih angka dan temukan triknya!
+            </p>
+
+        </div>
+
+        <!-- PILIHAN TRIK -->
+
+        <div class="contoh-perkalian">
+
+            <h3>🎯 Pilih Trik Perkalian</h3>
+
+            <div class="pilihan-jawaban">
+
+                <button onclick="tampilkanTrik(2)">× 2</button>
+
+                <button onclick="tampilkanTrik(5)">× 5</button>
+
+                <button onclick="tampilkanTrik(9)">× 9</button>
+
+                <button onclick="tampilkanTrik(10)">× 10</button>
+
+            </div>
+
+        </div>
+
+        <!-- HASIL TRIK -->
+
+        <div class="materi-intro">
+
+            <h3 id="judulTrik">
+                ✨ Pilih angka untuk melihat triknya
+            </h3>
+
+            <p id="penjelasanTrik">
+                Setiap angka memiliki pola perkalian
+                yang bisa kita pelajari.
+            </p>
+
+            <div id="contohTrik" class="hasil-perkalian">
+                Yuk mulai belajar! 😊
+            </div>
+
+        </div>
+
+        <div class="kesimpulan-materi">
+
+            <div class="kesimpulan-icon">🌟</div>
+
+            <div>
+                <h3>Ingat Ya!</h3>
+
+                <p>
+                    Trik perkalian membantu kita mengenali
+                    pola dan menghitung lebih cepat.
+                </p>
+
+                <p>
+                    Tetap pahami konsep perkaliannya
+                    dan rajin berlatih!
+                </p>
+            </div>
+
+        </div>
+
+        <button
+            class="btn-lanjut"
+            onclick="kembaliKeMenuDariTrik()">
+
+            Selesai Belajar ✓
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ========================================
+SCREEN BARU : CONTOH SOAL
+========================================= -->
+
+<div id="screenContohSoalMateri" class="screen" style="display: none;">
+
+    <div class="pengertian-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKeMenuDariContoh()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 MATERI 5</p>
+
+            <h2>Contoh Soal 🎯</h2>
+
+            <span>
+                Yuk belajar menyelesaikan soal perkalian!
+            </span>
+        </div>
+
+    </div>
+
+    <div class="pengertian-content">
+
+        <div class="materi-intro">
+
+            <div class="big-icon">🧠</div>
+
+            <h3>Belajar dari Contoh</h3>
+
+            <p>
+                Perhatikan cerita dan pertanyaan berikut.
+                Cobalah menghitung sebelum melihat pembahasannya!
+            </p>
+
+        </div>
+
+        <!-- SOAL 1 -->
+
+        <div class="contoh-perkalian">
+
+            <h3>🍎 Soal 1: Buah Apel</h3>
+
+            <p>
+                Ibu memiliki 3 keranjang.
+                Setiap keranjang berisi 4 apel.
+                Berapa jumlah seluruh apel?
+            </p>
+
+            <div class="big-icon">🧺 🍎 🍎 🍎 🍎</div>
+
+            <div class="hasil-perkalian">
+                3 × 4 = ?
+            </div>
+
+            <button
+                class="btn-lanjut"
+                onclick="tampilkanPembahasanContoh(1)">
+                Lihat Pembahasan 💡
+            </button>
+
+            <div id="pembahasanContoh1" style="display: none;">
+                <h3>Jawabannya: 12 apel 🎉</h3>
+                <p>4 + 4 + 4 = 12</p>
+                <p>Jadi, 3 × 4 = 12.</p>
+            </div>
+
+        </div>
+
+        <!-- SOAL 2 -->
+
+        <div class="contoh-perkalian">
+
+            <h3>✏️ Soal 2: Pensil</h3>
+
+            <p>
+                Ada 5 kotak pensil.
+                Setiap kotak berisi 2 pensil.
+                Berapa jumlah seluruh pensil?
+            </p>
+
+            <div class="big-icon">✏️ ✏️ ✏️ ✏️ ✏️</div>
+
+            <div class="hasil-perkalian">
+                5 × 2 = ?
+            </div>
+
+            <button
+                class="btn-lanjut"
+                onclick="tampilkanPembahasanContoh(2)">
+                Lihat Pembahasan 💡
+            </button>
+
+            <div id="pembahasanContoh2" style="display: none;">
+                <h3>Jawabannya: 10 pensil 🎉</h3>
+                <p>2 + 2 + 2 + 2 + 2 = 10</p>
+                <p>Jadi, 5 × 2 = 10.</p>
+            </div>
+
+        </div>
+
+        <!-- SOAL 3 -->
+
+        <div class="contoh-perkalian">
+
+            <h3>🌸 Soal 3: Bunga</h3>
+
+            <p>
+                Di taman terdapat 4 baris bunga.
+                Setiap baris memiliki 6 bunga.
+                Berapa jumlah seluruh bunga?
+            </p>
+
+            <div class="big-icon">🌸 🌸 🌸 🌸 🌸 🌸</div>
+
+            <div class="hasil-perkalian">
+                4 × 6 = ?
+            </div>
+
+            <button
+                class="btn-lanjut"
+                onclick="tampilkanPembahasanContoh(3)">
+                Lihat Pembahasan 💡
+            </button>
+
+            <div id="pembahasanContoh3" style="display: none;">
+                <h3>Jawabannya: 24 bunga 🎉</h3>
+                <p>6 + 6 + 6 + 6 = 24</p>
+                <p>Jadi, 4 × 6 = 24.</p>
+            </div>
+
+        </div>
+
+        <div class="kesimpulan-materi">
+
+            <div class="kesimpulan-icon">🌟</div>
+
+            <div>
+                <h3>Hebat!</h3>
+
+                <p>
+                    Kamu sudah mempelajari tiga contoh
+                    soal perkalian dalam kehidupan sehari-hari.
+                </p>
+
+                <p>
+                    Terus berlatih agar semakin mahir!
+                </p>
+            </div>
+
+        </div>
+
+        <button
+            class="btn-lanjut"
+            onclick="kembaliKeMenuDariContoh()">
+            Selesai Belajar ✓
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ========================================
+SCREEN 4 : PENGERTIAN PERKALIAN
+========================================= -->
+
+<div id="screenPengertian" class="screen">
+<div class="pengertian-header">
+
+    <button
+        class="btn-kembali"
+        onclick="kembaliKeMateri()">
+        ◀ Kembali
+    </button>
+
+    <div>
+        <p>📚 MATERI 1</p>
+
+        <h2>
+            Apa Itu Perkalian?
+        </h2>
+
+        <span>
+            Yuk kenalan dengan perkalian! 🔢
+        </span>
+    </div>
+
+</div>
+
+
+<div class="pengertian-content">
+
+    <!-- PENJELASAN -->
+
+    <div class="materi-intro">
+
+        <div class="big-icon">
+            🧮
+        </div>
+
+        <h3>
+            Apa itu perkalian?
+        </h3>
+
+        <p>
+            Perkalian adalah cara mudah untuk
+            menjumlahkan bilangan yang sama
+            secara berulang.
+        </p>
+
+        <p>
+            Dengan perkalian, kita dapat
+            menghitung banyak benda dengan
+            lebih cepat dan mudah.
+        </p>
+
+    </div>
+
+
+    <!-- TOMBOL LANJUT -->
+
+    <button
+        class="btn-lanjut"
+        onclick="lanjutKeContohPerkalian()">
+
+        Lanjut ke Contoh 🍎 ➜
+
+    </button>
+
+    </div>
+
+</div>
+
+
+<!-- ========================================
+SCREEN 5 : CONTOH PERKALIAN
+========================================= -->
+
+<div id="screenContohPerkalian" class="screen">
+
+    <div class="pengertian-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKePengertian()">
             ◀ Kembali
         </button>
 
@@ -393,11 +1031,11 @@
             <p>📚 MATERI 1</p>
 
             <h2>
-                Apa Itu Perkalian?
+                Contoh Perkalian 🍎
             </h2>
 
             <span>
-                Yuk kenalan dengan perkalian! 🔢
+                Yuk lihat bagaimana perkalian bekerja!
             </span>
         </div>
 
@@ -406,31 +1044,16 @@
 
     <div class="pengertian-content">
 
+        <!-- PENJELASAN -->
+
         <div class="materi-intro">
 
             <div class="big-icon">
-                🧮
+                🍎
             </div>
 
             <h3>
-                Perkalian adalah penjumlahan berulang
-            </h3>
-
-            <p>
-                Perkalian digunakan untuk menghitung
-                beberapa kelompok benda yang memiliki
-                jumlah sama.
-            </p>
-
-        </div>
-
-
-        <!-- CONTOH VISUAL -->
-
-        <div class="contoh-perkalian">
-
-            <h3>
-                Contoh sederhana
+                Mari kita lihat contohnya!
             </h3>
 
             <p>
@@ -439,6 +1062,16 @@
                 <strong>2 apel</strong>.
             </p>
 
+        </div>
+
+
+        <!-- KELOMPOK APEL -->
+
+        <div class="contoh-perkalian">
+
+            <h3>
+                🍎 Ada berapa semua apel?
+            </h3>
 
             <div class="kelompok-benda">
 
@@ -457,15 +1090,27 @@
             </div>
 
 
+            <!-- PENJUMLAHAN -->
+
             <div class="persamaan">
 
-                <div>
+                <p class="judul-persamaan">
+                    Kita jumlahkan semua apel:
+                </p>
+
+                <div class="persamaan-penjumlahan">
                     2 + 2 + 2 = <strong>6</strong>
                 </div>
+
 
                 <div class="arrow">
                     ⬇️
                 </div>
+
+
+                <p class="judul-persamaan">
+                    Dengan perkalian:
+                </p>
 
                 <div class="hasil-perkalian">
                     3 × 2 = <strong>6</strong>
@@ -476,24 +1121,33 @@
         </div>
 
 
-        <!-- KESIMPULAN -->
+        <!-- PENJELASAN ANGKA -->
 
         <div class="kesimpulan-materi">
 
             <div class="kesimpulan-icon">
-                ⭐
+                💡
             </div>
 
             <div>
 
                 <h3>
-                    Ingat!
+                    Apa artinya?
                 </h3>
 
                 <p>
-                    Perkalian adalah cara cepat
-                    untuk menjumlahkan bilangan
-                    yang sama secara berulang.
+                    Angka <strong>3</strong> menunjukkan
+                    jumlah kelompok.
+                </p>
+
+                <p>
+                    Angka <strong>2</strong> menunjukkan
+                    jumlah apel di setiap kelompok.
+                </p>
+
+                <p>
+                    Jadi jumlah seluruh apel adalah
+                    <strong>6</strong>.
                 </p>
 
             </div>
@@ -501,35 +1155,434 @@
         </div>
 
 
+        <!-- TOMBOL LANJUT -->
+
         <button
             class="btn-lanjut"
-            onclick="kembaliKeMateri()">
+            onclick="lanjutKeContohSoal()">
 
-            📚 Kembali ke Pilihan Materi
+            Lanjut ke Contoh Soal 🧠 ➜
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ========================================
+SCREEN 6 : CONTOH SOAL
+========================================= -->
+
+<div id="screenContohSoal" class="screen">
+
+    <div class="pengertian-header">
+
+        <button
+            class="btn-kembali"
+            onclick="kembaliKeContohPerkalian()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>📚 MATERI 1</p>
+
+            <h2>
+                Contoh Soal 🧠
+            </h2>
+
+            <span>
+                Yuk kita coba menghitung bersama!
+            </span>
+        </div>
+
+    </div>
+
+
+    <div class="pengertian-content">
+
+        <!-- SOAL -->
+
+        <div class="materi-intro">
+
+            <div class="big-icon">
+                🧠
+            </div>
+
+            <h3>
+                Coba Perhatikan!
+            </h3>
+
+            <p>
+                Ada <strong>4 kelompok</strong>.
+                Setiap kelompok memiliki
+                <strong>3 apel</strong>.
+            </p>
+
+        </div>
+
+
+        <!-- VISUAL APEL -->
+
+        <div class="contoh-perkalian">
+
+            <h3>
+                🍎 Hitung semua apel!
+            </h3>
+
+            <div class="kelompok-benda">
+
+                <div class="kelompok">
+                    🍎 🍎 🍎
+                </div>
+
+                <div class="kelompok">
+                    🍎 🍎 🍎
+                </div>
+
+                <div class="kelompok">
+                    🍎 🍎 🍎
+                </div>
+
+                <div class="kelompok">
+                    🍎 🍎 🍎
+                </div>
+
+            </div>
+
+
+            <!-- PERTANYAAN -->
+
+            <div class="persamaan">
+
+                <p>
+                    Ada berapa semua apel?
+                </p>
+
+                <div class="hasil-perkalian">
+                    4 × 3 = ?
+                </div>
+
+            </div>
+
+        </div>
+
+
+<!-- ========================================
+PILIHAN JAWABAN
+========================================= -->
+
+<div class="soal-pilihan">
+
+    <h3>
+        🎯 Pilih Jawaban yang Benar
+    </h3>
+
+    <p>
+        Berapa jumlah semua apel?
+    </p>
+
+    <div class="pilihan-jawaban">
+
+    <button onclick="jawabContohSoal(6)">
+        <span>🍎</span>
+        <strong>6</strong>
+    </button>
+
+    <button onclick="jawabContohSoal(10)">
+        <span>🍎</span>
+        <strong>10</strong>
+    </button>
+
+    <button onclick="jawabContohSoal(12)">
+        <span>🍎</span>
+        <strong>12</strong>
+    </button>
+
+</div>
+
+<p id="hasilContohSoal"></p>
+
+<button
+    id="btnLanjutCobaSendiri"
+    class="btn-lanjut"
+    onclick="lanjutKeCobaSendiri()"
+    style="display: none;">
+
+    Lanjut ke Coba Sendiri 🎯 ➜
+
+</button>
+
+</div>
+
+    </div>
+</div>
+
+<!-- HALAMAN COBA SENDIRI -->
+<section id="screenCobaSendiri" class="screen halaman-coba-sendiri" style="display: none;">
+
+    <div class="latihan-container">
+
+        <h2>🎯 Coba Sendiri!</h2>
+        <p>Yuk, buktikan kemampuan perkalianmu!</p>
+
+        <div class="latihan-info">
+            <span id="nomor-soal">Soal 1 dari 10</span>
+            <span id="skor-sementara">Skor: 0</span>
+        </div>
+
+        <div class="progress-latihan">
+            <div id="progress-latihan-bar"></div>
+        </div>
+
+        <div class="kartu-soal">
+            <h3 id="pertanyaan-latihan">2 × 3 = ...</h3>
+
+            <div id="pilihan-jawaban" class="pilihan-jawaban"></div>
+
+            <p id="feedback-jawaban"></p>
+        </div>
+
+        <button id="tombol-selanjutnya"
+                onclick="soalSelanjutnya()"
+                style="display: none;">
+            Soal Selanjutnya →
+        </button>
+
+        <div id="hasil-latihan" style="display: none;">
+            <h2>🏆 Latihan Selesai!</h2>
+            <p id="nilai-akhir"></p>
+            <p id="pesan-akhir"></p>
+
+            <button onclick="mulaiUlangLatihan()">
+                🔄 Ulangi Latihan
+            </button>
+
+            <button onclick="kembaliKeContohSoalDariLatihan()">
+                Kembali ke Materi
+            </button>
+        </div>
+
+        <button onclick="kembaliKeContohSoalDariLatihan()" class="btn-kembali-materi">
+            ← Kembali ke Materi
+        </button>
+    </div>
+</section>
+
+<!-- ========================================
+     HALAMAN LATIHAN CEPAT
+========================================= -->
+
+<section id="screenLatihanCepat" class="screen" style="display: none;">
+
+    <!-- HEADER -->
+    <div class="pengertian-header">
+
+        <button
+            type="button"
+            class="btn-kembali"
+            onclick="kembaliDariLatihanCepat()">
+            ◀ Kembali
+        </button>
+
+        <div>
+            <p>⚡ TANTANGAN PERKALIAN</p>
+
+            <h2>Latihan Cepat!</h2>
+
+            <span>
+                Yuk, buktikan kemampuan perkalianmu!
+            </span>
+        </div>
+
+    </div>
+
+    <!-- KONTEN LATIHAN -->
+    <div class="pengertian-content">
+
+        <!-- INFORMASI LATIHAN -->
+        <div class="materi-intro">
+
+            <div class="big-icon">
+                🎯
+            </div>
+
+            <h3>
+                Siap Menghadapi Tantangan?
+            </h3>
+
+            <p>
+                Kerjakan 10 soal perkalian.
+                Setiap jawaban benar mendapatkan
+                <strong>10 poin</strong>.
+                Semangat!
+            </p>
+
+        </div>
+
+        <!-- INFORMASI SKOR DAN PROGRES -->
+        <div class="contoh-perkalian">
+
+            <div class="latihan-info">
+                <span id="nomor-soal-cepat">
+                    Soal 1 dari 10
+                </span>
+
+                <span id="skor-cepat">
+                    Skor: 0
+                </span>
+            </div>
+
+            <div class="progress-latihan">
+                <div id="progress-cepat"></div>
+            </div>
+
+            <!-- AREA SOAL -->
+            <div class="kartu-soal" id="kartu-soal-cepat">
+
+                <div class="materi-intro">
+
+                    <div class="big-icon">
+                        🧠
+                    </div>
+
+                    <h3 id="pertanyaan-cepat"></h3>
+
+                </div>
+
+                <!-- ILUSTRASI SOAL CERITA -->
+                <div id="ilustrasi-cerita-cepat"></div>
+
+                <!-- PILIHAN JAWABAN -->
+                <div class="soal-pilihan">
+
+                    <h3>
+                        🎯 Pilih Jawaban yang Benar
+                    </h3>
+
+                    <div
+                        id="pilihan-cepat"
+                        class="pilihan-jawaban">
+                    </div>
+
+                </div>
+
+                <!-- KEYBOARD ANGKA -->
+                <div
+                    id="keyboard-cepat"
+                    class="soal-pilihan"
+                    style="display: none;">
+
+                    <h3>
+                        ✏️ Masukkan Jawabanmu
+                    </h3>
+
+                    <div class="persamaan">
+
+                        <div
+                            id="jawaban-isian-cepat"
+                            class="hasil-perkalian">
+                            _
+                        </div>
+
+                    </div>
+
+                    <div class="keyboard-angka">
+
+                        <button type="button" onclick="inputAngkaCepat(1)">1</button>
+                        <button type="button" onclick="inputAngkaCepat(2)">2</button>
+                        <button type="button" onclick="inputAngkaCepat(3)">3</button>
+
+                        <button type="button" onclick="inputAngkaCepat(4)">4</button>
+                        <button type="button" onclick="inputAngkaCepat(5)">5</button>
+                        <button type="button" onclick="inputAngkaCepat(6)">6</button>
+
+                        <button type="button" onclick="inputAngkaCepat(7)">7</button>
+                        <button type="button" onclick="inputAngkaCepat(8)">8</button>
+                        <button type="button" onclick="inputAngkaCepat(9)">9</button>
+
+                        <button type="button" onclick="hapusAngkaCepat()">⌫</button>
+                        <button type="button" onclick="inputAngkaCepat(0)">0</button>
+                        <button type="button" onclick="periksaIsianCepat()">✓</button>
+
+                    </div>
+
+                </div>
+
+                <!-- FEEDBACK -->
+                <p id="feedback-cepat"></p>
+
+            </div>
+
+        </div>
+
+        <!-- TOMBOL SOAL SELANJUTNYA -->
+        <button
+             type="button"
+    id="lanjut-cepat"
+    class="btn-lanjut"
+    onclick="soalSelanjutnyaCepat()"
+    style="display: none; visibility: visible;">
+
+    Soal Selanjutnya ➜
+
+        </button>
+
+        <!-- HASIL AKHIR -->
+        <div
+            id="hasil-latihan-cepat"
+            class="kesimpulan-materi"
+            style="display: none;">
+
+            <div class="kesimpulan-icon">
+                🏆
+            </div>
+
+            <div>
+
+                <h3>
+                    Tantangan Selesai!
+                </h3>
+
+                <p id="nilai-akhir-cepat"></p>
+
+                <p id="pesan-akhir-cepat"></p>
+
+            </div>
+
+            <button
+                type="button"
+                class="btn-lanjut"
+                onclick="mulaiLatihanCepat()">
+
+                🔄 Ulangi Latihan
+
+            </button>
+
+            <button
+                type="button"
+                class="btn-kembali-materi"
+                onclick="kembaliDariLatihanCepat()">
+
+                Kembali ke Materi
+
+            </button>
+
+        </div>
+
+        <!-- KEMBALI KE MATERI -->
+        <button
+            type="button"
+            class="btn-kembali-materi"
+            onclick="kembaliDariLatihanCepat()">
+
+            ← Kembali ke Materi
 
         </button>
 
     </div>
 
 </section>
-
-
-    <!-- FOOTER -->
-    <footer class="footer">
-
-        <p>
-            © 2026 PERKALIKU
-        </p>
-
-        <p>
-            Petualangan Perkalian Seru untuk
-            Siswa Kelas III SD
-        </p>
-
-    </footer>
-
 </div>
-
 
         <!-- FOOTER -->
         <footer class="footer">
@@ -539,7 +1592,12 @@
             </p>
 
             <p>
-                Petualangan Perkalian Seru untuk Siswa Kelas III SD
+                Petualangan Perkalian Seru untuk
+                Siswa Kelas III SD
+            </p>
+
+            <p>
+                Di Buat Oleh : Muhamad Firman Firdaus & Habibi
             </p>
 
         </footer>

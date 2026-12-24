@@ -50,32 +50,39 @@ body {
 
     position: relative;
 
-    background-image: url("../Gambar/Background HomeScreen.png");
+    background-image: url("../Gambar/Home\ Screen.jpeg");
     background-size: cover;
     background-position: center 35%;
     background-repeat: no-repeat;
 }
 .home-click-area {
     position: absolute;
-
     left: 50%;
-    top: 90%;
-
+    top: 85%;
     transform: translate(-50%, -50%);
 
-    width: 30%;
-    height: 12%;
+    width: 260px;
+    min-height: 65px;
 
-    background: transparent;
-    border: none;
+    background: linear-gradient(135deg, #ffca28, #ff8f00);
+    border: 3px solid white;
+    border-radius: 20px;
+
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
 
     cursor: pointer;
+    box-shadow: 0 5px 0 #d97706;
 
-    color: transparent;
+    opacity: 1;
+    visibility: visible;
+    z-index: 10;
 }
 
-.home-content {
-    max-width: 700px;
+.home-click-area:hover {
+    filter: brightness(1.08);
+    transform: translate(-50%, -53%);
 }
 
 
@@ -1072,7 +1079,433 @@ body {
     .kesimpulan-materi {
         align-items: flex-start;
     }
+}/* ========================================
+   SCREEN 5 : CONTOH PERKALIAN
+======================================== */
+
+#screenContohPerkalian {
+    padding: 45px 7%;
 }
+
+
+/* JUDUL SCREEN 5 */
+
+#screenContohPerkalian .pengertian-header {
+    max-width: 1000px;
+    margin: 0 auto 25px;
+}
+
+
+/* KARTU CONTOH */
+
+#screenContohPerkalian .contoh-perkalian {
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+    box-sizing: border-box;
+}
+
+
+/* APEL */
+
+#screenContohPerkalian .kelompok-benda {
+    margin-top: 25px;
+    margin-bottom: 30px;
+}
+
+
+/* KELOMPOK APEL */
+
+#screenContohPerkalian .kelompok {
+    min-width: 120px;
+    transition: transform 0.25s ease;
+}
+
+
+/* EFEK SAAT MOUSE DIARAHKAN */
+
+#screenContohPerkalian .kelompok:hover {
+    transform: translateY(-6px) scale(1.04);
+}
+
+
+/* PENJUMLAHAN */
+
+#screenContohPerkalian .persamaan-penjumlahan {
+    display: inline-block;
+
+    background: #fff7df;
+
+    color: #263b80;
+
+    padding: 12px 25px;
+
+    border-radius: 18px;
+
+    font-size: 26px;
+
+    margin: 8px 0;
+}
+
+
+/* JUDUL PERSAMAAN */
+
+#screenContohPerkalian .judul-persamaan {
+    margin-bottom: 8px;
+}
+
+
+/* HASIL PERKALIAN */
+
+#screenContohPerkalian .hasil-perkalian {
+    margin-top: 5px;
+
+    background: #e8f0ff;
+
+    color: #3159d9;
+
+    font-size: 30px;
+}
+
+
+/* KESIMPULAN */
+
+#screenContohPerkalian .kesimpulan-materi {
+    max-width: 1000px;
+    margin: auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* TOMBOL */
+
+#screenContohPerkalian .btn-lanjut {
+    margin-top: 5px;
+}
+
+
+/* ========================================
+RESPONSIVE SCREEN 5
+======================================== */
+
+@media (max-width: 600px) {
+
+    #screenContohPerkalian {
+        padding: 30px 20px;
+    }
+
+    #screenContohPerkalian .pengertian-header {
+        margin-bottom: 20px;
+    }
+
+    #screenContohPerkalian .contoh-perkalian {
+        padding: 22px 18px;
+    }
+
+    #screenContohPerkalian .kelompok {
+        font-size: 28px;
+        min-width: 95px;
+        padding: 15px 18px;
+    }
+
+    #screenContohPerkalian .persamaan-penjumlahan {
+        font-size: 22px;
+        padding: 10px 18px;
+    }
+
+    #screenContohPerkalian .hasil-perkalian {
+        font-size: 25px;
+    }
+
+}#screenContohPerkalian {
+    display: none;
+}
+/* ========================================
+   SCREEN 6 : CONTOH SOAL
+======================================== */
+
+#screenContohSoal {
+    display: none;
+}
+
+/* ========================================
+   SCREEN 6 : PILIHAN JAWABAN
+======================================== */
+
+.soal-pilihan {
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+
+    background: rgba(255, 255, 255, 0.96);
+
+    padding: 28px;
+
+    box-sizing: border-box;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.10);
+}
+
+
+/* JUDUL */
+
+.soal-pilihan h3 {
+    color: #263b80;
+
+    font-size: 24px;
+
+    margin-bottom: 8px;
+}
+
+
+/* PERTANYAAN */
+
+.soal-pilihan p {
+    color: #666;
+
+    margin-bottom: 22px;
+
+    font-size: 17px;
+}
+
+
+/* PILIHAN */
+
+.soal-pilihan .pilihan-jawaban {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 18px;
+
+    flex-wrap: wrap;
+}
+
+
+/* TOMBOL JAWABAN */
+
+.soal-pilihan .pilihan-jawaban button {
+
+    width: 110px;
+
+    min-height: 90px;
+
+    border: 3px solid #e8f0ff;
+
+    background: white;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    transition: 0.25s;
+
+    box-shadow:
+        0 5px 15px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+/* IKON */
+
+.soal-pilihan .pilihan-jawaban button span {
+
+    font-size: 24px;
+}
+
+
+/* ANGKA */
+
+.soal-pilihan .pilihan-jawaban button strong {
+
+    color: #3159d9;
+
+    font-size: 25px;
+}
+
+
+/* HOVER */
+
+.soal-pilihan .pilihan-jawaban button:hover {
+
+    transform: translateY(-5px);
+
+    border-color: #3159d9;
+
+    box-shadow:
+        0 8px 18px
+        rgba(49, 89, 217, 0.18);
+}
+
+
+/* HP */
+
+@media (max-width: 600px) {
+
+    .soal-pilihan {
+        padding: 22px 16px;
+    }
+
+    .soal-pilihan h3 {
+        font-size: 21px;
+    }
+
+    .soal-pilihan .pilihan-jawaban {
+        gap: 12px;
+    }
+
+    .soal-pilihan .pilihan-jawaban button {
+
+        width: 85px;
+
+        min-height: 80px;
+    }
+
+}
+
+/* ========================================
+   HASIL JAWABAN SCREEN 6
+======================================== */
+
+#hasilContohSoal {
+
+    margin: 20px auto 10px;
+
+    min-height: 30px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    text-align: center;
+
+}
+
+
+/* JAWABAN BENAR */
+
+#hasilContohSoal.jawaban-benar {
+
+    color: #27ae60;
+
+    animation:
+        jawabanBenar 0.5s ease;
+}
+
+
+/* JAWABAN SALAH */
+
+#hasilContohSoal.jawaban-salah {
+
+    color: #e74c3c;
+
+    animation:
+        jawabanSalah 0.35s ease;
+}
+
+
+/* ANIMASI BENAR */
+
+@keyframes jawabanBenar {
+
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.15);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* ANIMASI SALAH */
+
+@keyframes jawabanSalah {
+
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-8px);
+    }
+
+    50% {
+        transform: translateX(8px);
+    }
+
+    75% {
+        transform: translateX(-5px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+
+}
+
+
+/* TOMBOL LANJUT MUNCUL */
+
+.animasi-muncul {
+
+    animation:
+        munculLanjut 0.5s ease;
+
+}
+
+
+@keyframes munculLanjut {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* TOMBOL JAWABAN YANG SUDAH TERKUNCI */
+
+.pilihan-jawaban button:disabled {
+
+    cursor: default;
+
+    opacity: 0.65;
+}
+
 /* ========================================
    KONDISI AWAL SCREEN
 ======================================== */
@@ -1081,4 +1514,343 @@ body {
 #screenMateri,
 #screenPengertian {
     display: none;
+}
+/* ==================================
+   TAMPILAN COBA SENDIRI PERKALIKU
+================================== */
+
+.halaman-coba-sendiri {
+    width: 100%;
+    min-height: 100vh;
+    padding: 30px 15px;
+    box-sizing: border-box;
+    background: linear-gradient(135deg, #e0f7fa, #e8f5e9);
+}
+
+.latihan-container {
+    max-width: 650px;
+    margin: auto;
+    padding: 25px;
+    background: white;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+}
+
+.latihan-container h2 {
+    color: #176b87;
+}
+
+.latihan-info {
+    display: flex;
+    justify-content: space-between;
+    margin: 25px 0 10px;
+    font-weight: bold;
+}
+
+.progress-latihan {
+    width: 100%;
+    height: 12px;
+    background: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#progress-latihan-bar {
+    width: 0%;
+    height: 100%;
+    background: #2ecc71;
+    transition: width 0.3s;
+}
+
+/* PROGRES LATIHAN CEPAT */
+#progress-cepat {
+    width: 0%;
+    height: 100%;
+    background: #20a464;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.kartu-soal {
+    margin-top: 25px;
+    padding: 25px 15px;
+    background: #f4faff;
+    border-radius: 18px;
+}
+
+#pertanyaan-latihan {
+    font-size: 35px;
+    color: #174a7e;
+    margin-bottom: 25px;
+}
+
+.pilihan-jawaban {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.pilihan-btn {
+    padding: 16px;
+    border: 2px solid #b8dff0;
+    border-radius: 12px;
+    background: white;
+    font-size: 22px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.pilihan-btn:hover:not(:disabled) {
+    background: #dff4ff;
+    transform: scale(1.03);
+}
+
+.pilihan-btn:disabled {
+    cursor: default;
+}
+
+.pilihan-btn.jawaban-benar {
+    background: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.pilihan-btn.jawaban-salah {
+    background: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+#feedback-jawaban {
+    margin-top: 20px;
+    font-weight: bold;
+    min-height: 25px;
+}
+
+#tombol-selanjutnya,
+#hasil-latihan button,
+.btn-kembali-materi {
+    margin-top: 20px;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 12px;
+    background: #168aad;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#hasil-latihan {
+    margin-top: 25px;
+    padding: 20px;
+    background: #fff8df;
+    border-radius: 16px;
+}
+
+.btn-kembali-materi {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    background: #6c757d;
+}
+
+@media (max-width: 480px) {
+    .latihan-container {
+        padding: 18px 12px;
+    }
+
+    #pertanyaan-latihan {
+        font-size: 28px;
+    }
+
+    .pilihan-btn {
+        padding: 13px;
+    }
+}
+
+/* ========================================
+   GARIS BILANGAN PERKALIKU
+======================================== */
+
+.garis-bilangan {
+    margin: 25px auto;
+    padding: 20px;
+    max-width: 450px;
+    background: #f0f8ff;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.angka-bilangan {
+    display: flex;
+    justify-content: space-around;
+    font-size: 22px;
+    font-weight: bold;
+    color: #2457a6;
+    margin-bottom: 15px;
+}
+
+.garis-lompatan {
+    font-size: 20px;
+    font-weight: bold;
+    color: #16a085;
+    padding: 12px;
+    background: white;
+    border-radius: 10px;
+}
+
+/* ========================================
+   KEYBOARD ANGKA LATIHAN CEPAT
+======================================== */
+
+#keyboard-cepat {
+    margin-top: 24px;
+    padding: 20px;
+    background: #f0f7ff;
+    border-radius: 20px;
+    border: 2px solid #d7e9ff;
+}
+
+#keyboard-cepat h3 {
+    text-align: center;
+    color: #245b91;
+    margin-bottom: 18px;
+}
+
+#keyboard-cepat .persamaan {
+    margin-bottom: 18px;
+}
+
+#keyboard-cepat #jawaban-isian-cepat {
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border: 3px dashed #74a9e8;
+    border-radius: 14px;
+    color: #245b91;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+#keyboard-cepat .keyboard-angka {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+#keyboard-cepat .keyboard-angka button {
+    min-height: 66px;
+    border: none;
+    border-radius: 15px;
+    background: white;
+    color: #245b91;
+    font-size: 26px;
+    font-weight: bold;
+    box-shadow: 0 4px 0 #c8d9eb;
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+#keyboard-cepat .keyboard-angka button:active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 #c8d9eb;
+}
+
+/* Tombol hapus */
+#keyboard-cepat .keyboard-angka button:nth-child(10) {
+    background: #ffe5e5;
+    color: #d43d3d;
+    box-shadow: 0 4px 0 #f3bcbc;
+}
+
+/* Tombol periksa */
+#keyboard-cepat .keyboard-angka button:nth-child(12) {
+    background: #20a464;
+    color: white;
+    box-shadow: 0 4px 0 #147747;
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    #keyboard-cepat {
+        padding: 14px;
+    }
+
+    #keyboard-cepat .keyboard-angka {
+        gap: 10px;
+    }
+
+    #keyboard-cepat .keyboard-angka button {
+        min-height: 62px;
+        font-size: 24px;
+    }
+}
+#feedback-cepat {
+    display: block;
+    margin-top: 20px;
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#lanjut-cepat {
+    display: none;
+    width: 100%;
+    margin: 20px auto;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+}
+/* TOMBOL MUSIK PERKALIKU */
+.btn-music {
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    padding: 12px 20px;
+    background: white;
+    color: #245b91;
+    border: 3px solid #74a9e8;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 20;
+}
+
+.btn-music:hover {
+    transform: scale(1.05);
+}
+
+/* ========================================
+   BACKGROUND HALAMAN BELAJAR
+   TANPA MENGUBAH HOME SCREEN
+======================================== */
+
+.screen:not(#screenHome):not(#screenMenu) {
+    min-height: 100vh;
+
+    padding: 45px 7%;
+
+    background-image:
+        linear-gradient(
+            rgba(255, 255, 255, 0.12),
+            rgba(255, 255, 255, 0.12)
+        ),
+        url("../Gambar/Background Menu.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 }

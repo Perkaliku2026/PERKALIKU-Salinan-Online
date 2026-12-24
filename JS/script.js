@@ -1548,21 +1548,26 @@ function suaraKlik() {
 
 
 // Kontrol musik latar
+
 function toggleMusic() {
-    const musik = audioPerkaliku.background;
+    const musik = document.getElementById("backgroundMusic");
     const tombol = document.getElementById("btnMusic");
 
     if (musik.paused) {
-        musik.play().then(() => {
-            tombol.textContent = "🔊 Musik ON";
-        }).catch(error => {
-            console.log("Musik gagal diputar:", error);
-        });
+        musik.play()
+            .then(() => {
+                tombol.textContent = "🔊 Musik ON";
+            })
+            .catch(error => {
+                console.log("Musik gagal diputar:", error);
+                tombol.textContent = "🔇 Musik OFF";
+            });
     } else {
         musik.pause();
         tombol.textContent = "🔇 Musik OFF";
     }
 }
+
 // ========================================
 // EFEK SUARA KLIK TOMBOL PERKALIKU
 // ========================================
